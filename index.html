@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OA Teklif - Teklif Oluşturma</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>OA Teklif Formu</h1>
+            <button id="settingsBtn" class="btn btn-secondary">⚙️ Ayarlar</button>
+        </header>
+
+        <div class="content">
+            <div class="form-section">
+                <h2>Müşteri Bilgileri</h2>
+                <div class="form-group">
+                    <label for="customerName">Firma Ünvanı:</label>
+                    <input type="text" id="customerName" placeholder="Müşteri firma adını giriniz">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>Ürün Listesi</h2>
+                <div class="products-container">
+                    <div class="products-header">
+                        <div class="header-item">Sıra</div>
+                        <div class="header-item">Ürün Adı</div>
+                        <div class="header-item">Birim</div>
+                        <div class="header-item">Adet</div>
+                        <div class="header-item">Birim Fiyat</div>
+                        <div class="header-item">Toplam</div>
+                        <div class="header-item">İşlem</div>
+                    </div>
+                    <div id="productsList" class="products-list">
+                        <!-- Ürünler buraya eklenecek -->
+                    </div>
+                </div>
+                <button id="addProductBtn" class="btn btn-primary">+ Ürün Ekle</button>
+            </div>
+
+            <div class="form-section">
+                <div class="total-section">
+                    <div class="total-item total-final">
+                        <span>Genel Toplam:</span>
+                        <span id="grandTotal">0,00 ₺</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <button id="generatePdfBtn" class="btn btn-success">📄 PDF Oluştur</button>
+                <button id="clearFormBtn" class="btn btn-danger">🗑️ Formu Temizle</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+
+    <footer class="app-footer">
+        <div>
+            <span>© OA Teklif - <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span>
+            <span style="margin-left: 16px;">|</span>
+            <span style="margin-left: 16px;">onuraksoy tarafından geliştirildi - <a href="https://onuraksoy.com.tr" target="_blank" rel="noopener">onuraksoy.com.tr</a></span>
+        </div>
+    </footer>
+</body>
+</html> 
